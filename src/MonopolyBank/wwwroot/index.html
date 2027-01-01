@@ -9,7 +9,8 @@
     <meta name="theme-color" content="#d7262b" />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <!-- No apple-mobile-web-app-status-bar-style on purpose: with black-translucent, iOS 26 home screen apps get a blurred
+         fade over the top bar. Without it the page starts below an opaque status bar. iOS reads this at install time. -->
     <meta name="apple-mobile-web-app-title" content="Bank" />
     <!-- Link previews (chat apps, social). Absolute URLs; the Pages workflow swaps in the deployed URL. -->
     <meta property="og:type" content="website" />
